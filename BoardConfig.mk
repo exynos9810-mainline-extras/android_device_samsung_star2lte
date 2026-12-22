@@ -10,7 +10,8 @@ $(call soong_config_set,samsungCameraVars,extra_ids,50)
 TARGET_SCREEN_DENSITY := 560
 
 # Kernel
-TARGET_KERNEL_CONFIG := exynos9810-star2lte_defconfig
+TARGET_KERNEL_CONFIG := exynos9810_defconfig
+TARGET_KERNEL_ADDITIONAL_FLAGS += SAMSUNG_DTBS=exynos/exynos9810-star2lte-native-display.dtb
 
 # Inherit from the common tree
 include device/samsung/exynos9810-common/BoardConfigCommon.mk
