@@ -318,22 +318,26 @@
 	</path>
 
 	<path name="route-main-mic">
-		<ctl name="AIF1TX1 Input 1" value="IN3L" />
-		<ctl name="AIF1TX2 Input 1" value="IN3R" />
+		<ctl name="ASRC1IN1L Input 1" value="IN3L" />
+		<ctl name="ASRC1IN1R Input 1" value="IN3R" />
+		<ctl name="AIF1TX1 Input 1" value="ASRC1IN1L" />
+		<ctl name="AIF1TX2 Input 1" value="ASRC1IN1R" />
 		<ctl name="DMIC1 Switch" value="1" />
 		<ctl name="DMIC3 Switch" value="1" />
 	</path>
 
 	<path name="route-sub-mic">
-		<ctl name="AIF1TX1 Input 1" value="IN4L" />
-		<ctl name="AIF1TX2 Input 1" value="IN4L" />
+		<ctl name="ASRC1IN1L Input 1" value="IN4L" />
+		<ctl name="AIF1TX1 Input 1" value="ASRC1IN1L" />
+		<ctl name="AIF1TX2 Input 1" value="ASRC1IN1L" />
 		<ctl name="DMIC4 Switch" value="1" />
 	</path>
 
 	<path name="route-headset-mic">
+		<ctl name="ASRC1IN1L Input 1" value="IN1L" />
+		<ctl name="AIF1TX1 Input 1" value="ASRC1IN1L" />
+		<ctl name="AIF1TX2 Input 1" value="ASRC1IN1L" />
 		<ctl name="IN1L Mux" value="B" />
-		<ctl name="AIF1TX1 Input 1" value="IN1L" />
-		<ctl name="AIF1TX2 Input 1" value="IN1L" />
 	</path>
 	<!-- Universal9810 codec configurations end -->
 
