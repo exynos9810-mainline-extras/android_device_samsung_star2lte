@@ -19,7 +19,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 PRODUCT_VENDOR_PROPERTIES += vendor.mesa.pan.mesa.debug=noafbc
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/display/display_id_4633128672291735937.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4633128672291735937.xml
+    $(LOCAL_PATH)/configs/display/display_id_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_0.xml
 
 # Audio
 PRODUCT_COPY_FILES += \

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<displayConfiguration>
+    <densityMapping>
+        <density>
+            <width>1080</width>
+            <height>2220</height>
+            <density>420</density>
+        </density>
+        <density>
+            <width>1440</width>
+            <height>2960</height>
+            <density>560</density>
+        </density>
+    </densityMapping>
+
+    <!--
+         The panel driver's backlight is linear in light, from 2 to 400 nits (the normal
+         range of the star2 A3 S0 panel dimming table). The sunlight boost above 400 nits
+         is not implemented.
+    -->
+    <screenBrightnessMap>
+        <point>
+            <value>0.0</value>
+            <nits>2</nits>
+        </point>
+        <point>
+            <value>1.0</value>
+            <nits>400</nits>
+        </point>
+    </screenBrightnessMap>
+</displayConfiguration>
