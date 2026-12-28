@@ -24,3 +24,7 @@ PRODUCT_COPY_FILES += \
 # Audio
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml
+
+# Where to hold the phone, on the NFC page of Settings
+PRODUCT_PACKAGES += \
+    NfcDetectionPointOverlayStar2lte
