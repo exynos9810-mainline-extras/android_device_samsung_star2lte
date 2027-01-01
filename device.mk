@@ -16,8 +16,6 @@ $(call inherit-product, vendor/samsung/star2lte/star2lte-vendor.mk)
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
 # Display
-PRODUCT_VENDOR_PROPERTIES += vendor.mesa.pan.mesa.debug=noafbc
-
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/display/display_id_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_0.xml
 
