@@ -14,6 +14,10 @@ $(call inherit-product, device/samsung/star2lte/device.mk)
 # Inherit some common Lineage stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Compile the system server completely, it takes part in starting and switching apps. The generic
+# products ask for a profile, and only this file overrides them.
+PRODUCT_SYSTEM_SERVER_COMPILER_FILTER := speed
+
 # Device identifier, this must come after all inclusions
 PRODUCT_NAME := lineage_star2lte
 PRODUCT_DEVICE := star2lte
